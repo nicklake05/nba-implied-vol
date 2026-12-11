@@ -1,0 +1,6 @@
+Game: SA at NY, ESPN 401859966, Kalshi 26JUN10SASNYK
+Pregame Kalshi P(NY wins): 0.55
+Fitted pregame expected margin mu: +1.2 points; implied vol sigma: 13.7 points
+Biggest NY deficit: -29 at minute 20.9 (SA 71, NY 42); model P = 0.003, ESPN P = 0.011, Kalshi P = 0.115
+Lowest Kalshi price for NY: 0.05 at minute 40.1 (lead -15)
+Plays matched to a Kalshi price: 89%
